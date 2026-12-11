@@ -125,7 +125,7 @@ Snakemake pipline for the mapping and gene read counting of RNA-seq data using S
 ![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/consensusRegions)
 ![repo-size](https://shields.io/github/repo-size/sebastian-gregoricchio/consensusRegions)
 [![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/consensusRegions?style=social)](https://github.com/sebastian-gregoricchio/consensusRegions/fork)
-<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/DEprot) -->
+<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/consensusRegions) -->
 
 An R-package to identify consensus reagions (e.g., ChIP/ATAC-seq peaks) across replicates.
 
@@ -164,7 +164,7 @@ An R-package to impute, normalize and perform differential analyses on proteomic
 ![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/RegionSetDE)
 ![repo-size](https://shields.io/github/repo-size/sebastian-gregoricchio/RegionSetDE)
 [![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/RegionSetDE?style=social)](https://github.com/sebastian-gregoricchio/RegionSetDE/fork)
-<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/DEprot) -->
+<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/RegionSetDE) -->
 
 Differential analysis of chromatin signal over user-defined genomic region sets, without peak calling.
 
@@ -202,17 +202,36 @@ An R-package for daily tasks required to handle biological data as well as avoid
 ![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/power4peaks)
 ![repo-size](https://shields.io/github/repo-size/sebastian-gregoricchio/power4peaks)
 [![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/power4peaks?style=social)](https://github.com/sebastian-gregoricchio/power4peaks/fork)
-<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/Rseb) -->
+<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/power4peaks) -->
 
 An R-package for power and sample size calculcation for ChIP/ATAC/CUT&Tag data differential analyses.
 
 [<img src="https://contrib.rocks/image?repo=sebastian-gregoricchio/power4peaks" align="left" height=30/>](https://github.com/sebastian-gregoricchio)
 
-
-
-
-<br>
 <br/><br/>
+<br/><br/>
+
+
+
+## [scEpiplex](https://sebastian-gregoricchio.github.io/scEpiplex/)
+
+[<img src="https://sebastian-gregoricchio.github.io/scEpiplex/resources/scEpiplex_logo.png" class="padding" align="left" height=150/>](https://sebastian-gregoricchio.github.io/scEpiplex)
+![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/scEpiplex)
+![repo-size](https://shields.io/github/repo-size/sebastian-gregoricchio/scEpiplex)
+[![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/scEpiplex?style=social)](https://github.com/sebastian-gregoricchio/scEpiplex/fork)
+<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/scEpiplex) -->
+
+Analysis of single-cell data in which several histone/epigenetic marks are measured in the same cells, such as 'ChromaPlex' data processed by 'epidex'.
+
+[<img src="https://contrib.rocks/image?repo=sebastian-gregoricchio/scEpiplex" align="left" height=30/>](https://github.com/sebastian-gregoricchio)
+
+
+
+<br/><br/>
+<br/><br/>
+
+
+------------------------------------
 
 # Contact
 [<img src="https://contrib.rocks/image?repo=sebastian-gregoricchio/sebastian-gregoricchio.github.io" align="left" height=50/>](https://github.com/sebastian-gregoricchio) For any information contact [s.gregoricchio@nki.nl](mailto:s.gregoricchio@nki.nl).
