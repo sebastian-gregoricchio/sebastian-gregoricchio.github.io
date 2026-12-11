@@ -119,6 +119,26 @@ Snakemake pipline for the mapping and gene read counting of RNA-seq data using S
 
 # R-packages
 
+## [consensusRegions](https://sebastian-gregoricchio.github.io/consensusRegions/)
+
+[<img src="https://sebastian-gregoricchio.github.io/consensusRegions/consensusRegions_logo.png" class="padding" align="left" height=150/>](https://sebastian-gregoricchio.github.io/consensusRegions)
+![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/consensusRegions)
+![repo-size](https://shields.io/github/repo-size/sebastian-gregoricchio/consensusRegions)
+[![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/consensusRegions?style=social)](https://github.com/sebastian-gregoricchio/consensusRegions/fork)
+<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/DEprot) -->
+
+An R-package to identify consensus reagions (e.g., ChIP/ATAC-seq peaks) across replicates.
+
+<img src="https://contrib.rocks/image?repo=sebastian-gregoricchio/consensusRegions" align="left" height=30/>
+
+<br/><br/>
+
+<br/><br/>
+
+
+
+
+
 ## [DEprot](https://sebastian-gregoricchio.github.io/DEprot/)
 
 [<img src="https://sebastian-gregoricchio.github.io/DEprot/DEprot_logo.png" class="padding" align="left" height=150/>](https://sebastian-gregoricchio.github.io/DEprot)
@@ -127,13 +147,34 @@ Snakemake pipline for the mapping and gene read counting of RNA-seq data using S
 [![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/DEprot?style=social)](https://github.com/sebastian-gregoricchio/DEprot/fork)
 <!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/DEprot) -->
 
-An R-package to impute, normalize and perform differential analyses on proteomics data (LFQ-based) 
+An R-package to impute, normalize and perform differential analyses on proteomics data (LFQ-based)
 
 <img src="https://contrib.rocks/image?repo=sebastian-gregoricchio/DEprot" align="left" height=30/>
 
 <br/><br/>
 
 <br/><br/>
+
+
+
+
+## [RegionSetDE](https://sebastian-gregoricchio.github.io/RegionSetDE/)
+
+[<img src="https://sebastian-gregoricchio.github.io/RegionSetDE/RegionSetDE_logo.png" class="padding" align="left" height=150/>](https://sebastian-gregoricchio.github.io/RegionSetDE)
+![release](https://img.shields.io/github/v/release/sebastian-gregoricchio/RegionSetDE)
+![repo-size](https://shields.io/github/repo-size/sebastian-gregoricchio/RegionSetDE)
+[![forks](https://img.shields.io/github/forks/sebastian-gregoricchio/RegionSetDE?style=social)](https://github.com/sebastian-gregoricchio/RegionSetDE/fork)
+<!-- ![update](https://badges.pufler.dev/updated/sebastian-gregoricchio/DEprot) -->
+
+Differential analysis of chromatin signal over user-defined genomic region sets, without peak calling.
+
+<img src="https://contrib.rocks/image?repo=sebastian-gregoricchio/RegionSetDE" align="left" height=30/>
+
+<br/><br/>
+
+<br/><br/>
+
+
 
 
 ## [Rseb](https://sebastian-gregoricchio.github.io/Rseb/)
@@ -184,6 +225,3 @@ An R-package for power and sample size calculcation for ChIP/ATAC/CUT&Tag data d
 ----------------------------------------------------------------------------------------------
 
 ![Visitor count: ](https://profile-counter.glitch.me/sebastian-gregoricchio/count.svg)
-
-
-
